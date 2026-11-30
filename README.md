@@ -1,6 +1,6 @@
 Hi I'm Conor.
 
-Architect (Platform Engineering) at Slalom Build.
+Principal SRE at Cricket Australia.
 
 Melbourne, Australia 🇦🇺
 
